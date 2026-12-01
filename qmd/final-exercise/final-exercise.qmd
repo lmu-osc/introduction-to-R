@@ -39,7 +39,7 @@ Throughout this script I will use a mixture of [`tidyverse`](../basics/tidyverse
 
 1.  Admittedly not the easiest data loading exercise. One file is a `.csv` file, the other an SPSS file (`.sav`). Take a look [here](../load-data/load-data.qmd) to see how to load them into R.
 2.  You need to install `haven` to load the `.sav` file.
-3.  You need to look at the `sep` argument in `read.csv()`: It needs to specify how the values in the `.csv` file are separated. Use a text editor to take a look into the file itself to find out what the separator should be. We have seen a similar example in [Loading Data: Exercise 2](https://lmu-osc.github.io/introduction-to-R/qmd/load-data/load-data-exercise.html#exercies-2).
+3.  You need to look at the `sep` argument in `read.csv()`: It needs to specify how the values in the `.csv` file are separated. Use a text editor to take a look into the file itself to find out what the separator should be. We have seen a similar example in [Loading Data: Exercise 2](https://lmu-osc.github.io/introduction-to-R/qmd/load-data/load-data-exercise.html#exercise-2).
 :::
 
 ::: {.callout-caution collapse="true"}
@@ -183,7 +183,7 @@ Hmm, so the differences in the mean team height are really small in most cases! 
 
 ### 2) Paired t-test
 
-Do a paired t-test comparing the winning teams height vs the losing teams height. Again use a [`for-loop`](../loops/loops.qmd) to test for men and women separately. Save the result in a [list](https://lmu-osc.github.io/introduction-to-R/qmd/data-structures/data-structures.html#honorable-mention-list), and name the list elements.
+Do a paired t-test comparing the winning teams height vs the losing teams height. Again use a [`for-loop`](../loops/loops.qmd) to test for men and women separately. Save the result in a [list](https://lmu-osc.github.io/introduction-to-R/qmd/data-structures/data-structures.html#list), and name the list elements.
 
 ::: {.callout-tip collapse="true"}
 ## Hint
