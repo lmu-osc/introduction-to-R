@@ -8,7 +8,7 @@ Here you can find a collection of resources that might help you with this tutori
 Cheat Sheets organize the most important commands in an clear way. You can use the recommendations already during this workshop, or even create your own.
 
 ### `Base R`
-You can find a collection of the most important `Base R` commands [here](https://iqss.github.io/dss-workshops/R/Rintro/base-r-cheat-sheet.pdf).
+You can find a collection of the most important `Base R` commands [here](https://rstudio.github.io/cheatsheets/base-r.pdf).
 
 
 ### `tidyverse`
